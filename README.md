@@ -67,7 +67,7 @@ source venv/bin/activate
 
 ```bash
 pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirementsLoad.txt
 ```
 
 #### Запуск веб-приложения
